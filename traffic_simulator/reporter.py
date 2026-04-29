@@ -16,7 +16,7 @@ from .simulation import SimulationState
 class TrafficReporter:
     """Generate summary reports from collected simulation snapshots.
 
-    Three artefacts are produced:
+    Three artifacts are produced:
 
     * ``traffic_report.csv``  – tabular data for every report interval
     * ``traffic_report.txt``  – human-readable text summary

@@ -1,4 +1,4 @@
-"""Highway visualiser – produces PNG snapshots of the simulation state."""
+"""Highway visualizer – produces PNG snapshots of the simulation state."""
 
 import os
 from typing import List
