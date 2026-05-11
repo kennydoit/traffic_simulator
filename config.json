@@ -1,0 +1,31 @@
+{
+  "highway": {
+    "length_km": 100,
+    "num_exits": 10,
+    "num_lanes": 2
+  },
+  "vehicles": {
+    "initial_cars": 50,
+    "initial_semis": 20,
+    "car_speed_kmh": {"min": 90, "max": 130},
+    "semi_speed_kmh": {"min": 70, "max": 100}
+  },
+  "rush_hour": {
+    "morning_start": "07:00",
+    "morning_end": "10:00",
+    "evening_start": "15:00",
+    "evening_end": "19:00",
+    "multiplier": 3.0,
+    "base_cars_per_minute": 2.0,
+    "base_semis_per_minute": 0.5
+  },
+  "simulation": {
+    "start_time": "00:00",
+    "duration_hours": 24,
+    "time_step_minutes": 1,
+    "image_interval_minutes": 60,
+    "report_interval_minutes": 15,
+    "output_dir": "output",
+    "random_seed": null
+  }
+}
